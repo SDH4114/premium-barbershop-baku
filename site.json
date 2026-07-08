@@ -6,7 +6,10 @@
   "createdAt": "2026-07-08T07:57:37+04:00",
   "source": "telegram-bot-request",
   "deploy": {
-    "provider": "static-files",
-    "url": ""
+    "provider": "github_pages",
+    "repo": "SDH4114/premium-barbershop-baku",
+    "url": "https://SDH4114.github.io/premium-barbershop-baku/",
+    "branch": "main",
+    "deployedAt": "2026-07-08T08:28:51.356Z"
   }
 }
